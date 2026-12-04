@@ -620,6 +620,8 @@ footer p {
   color: white;
   font-size: 25px;
   cursor: pointer;
+  justify-content: center; /* 水平置中 */
+  align-items: center;     /* 垂直置中 */
 }
 
 .hero-dots {
